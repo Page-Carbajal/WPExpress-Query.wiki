@@ -37,7 +37,7 @@ function getFiveBooksPermalinksImproved()
 
 WPExpress/Query uses only **WordPress** and ***vanilla PHP*** objects. 
 
-To activate helper methods like **getPermalink**, **getThumbnail** and others, you have to use **WPExpress/BaseModel**
+To activate helper methods like **getPermalink**, **getThumbnail** and others, you have to use **[WPExpress/BaseModel](https://github.com/Page-Carbajal/WPExpress/wiki/BaseModel)**
 
 ##Where to go next
 
