@@ -4,7 +4,34 @@ The WPExpress/Query component is a set of classes which help you run the DB oper
 
 The **Query** class is a container for static methods to instantiate every class (**Post**, **MetaField**, **Taxonomy**) related to the DB. 
 
-Unlike the classes in WPExpress this method return **WordPress** specific objects. So if for instance you need a list of 5 custom posts you would run something like this. 
+Unlike the classes in WPExpress this method return **WordPress** specific objects. So if for instance, if you wanted to create a function to return the permalinks of 5 **Custom Post Types** let's call'em **Books**, you will do something like this. 
+
+```php
+function getFiveBooksPermalinks()
+{
+    $list = array();
+    $fiveBooks = Query::Custom('book')->limit(5)->get();
+
+    foreach($fiveBooks as $post)
+    {
+        $list[] = get_permalink($post->ID);
+    }
+    return $list;
+}
+```
+
+**Or something a little prettier like this**
+
+```php
+function getFiveBooksPermalinksImproved()
+{
+    $fiveBooks = Query::Custom('book')->limit(5)->get();
+
+    $return array_map( function($post){
+        return get_permalink($post->ID)
+    }, $fiveBooks );
+}
+```
 
 ##Where to go next
 
