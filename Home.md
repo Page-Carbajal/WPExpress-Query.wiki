@@ -33,6 +33,9 @@ function getFiveBooksPermalinksImproved()
 }
 ```
 
+**Notice** the use of **post->ID**. This is a **WP_Post** object. You can call properties like **$post->post_parent**, **$post->post_title**, and so on.
+
+
 ##Where to go next
 
 All the documentation for the class is contained in the [WPExpress/Wiki](https://github.com/Page-Carbajal/WPExpress/wiki#contents). Enjoy!
