@@ -35,6 +35,9 @@ function getFiveBooksPermalinksImproved()
 
 **Notice** the use of **post->ID**. This is a **WP_Post** object. You can call properties like **$post->post_parent**, **$post->post_title**, and so on.
 
+WPExpress/Query uses only **WordPress** and ***vanilla PHP*** objects. 
+
+To activate helper methods like **getPermalink**, **getThumbnail** and others, you have to use **WPExpress/BaseModel**
 
 ##Where to go next
 
