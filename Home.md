@@ -1,6 +1,6 @@
-##Welcome to the WPExpress/Query wiki!
+## Welcome to the WPExpress/Query wiki!
 
-The WPExpress/Query component is a set of classes which help you run the DB operations in a safe environment. 
+The **WPExpress/Query** component is a set of classes which help you run the DB operations in a safe environment. 
 
 The **Query** class is a container for static methods to instantiate every class (**Post**, **MetaField**, **Taxonomy**) related to the DB. 
 
@@ -39,7 +39,7 @@ WPExpress/Query uses only **WordPress** and ***vanilla PHP*** objects.
 
 To activate helper methods like **getPermalink**, **getThumbnail** and others, you have to use **[WPExpress/BaseModel](https://github.com/Page-Carbajal/WPExpress/wiki/BaseModel)**
 
-##Where to go next
+## Where to go next
 
 All the documentation for the class is contained in the [WPExpress/Wiki](https://github.com/Page-Carbajal/WPExpress/wiki#contents). Enjoy!
 
